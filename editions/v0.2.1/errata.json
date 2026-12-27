@@ -1,0 +1,42 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24422812",
+  "base_archive_sha256": "209856408c86dd16e0edbe4d49955e4cdcb3d76ace9b66513c33fe8f1c80116a",
+  "concept_doi": "10.5281/zenodo.24422515",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f05-left-body-08",
+      "json_path": "pages[4].surfaces[1].units[7].text",
+      "start": 14,
+      "end": 15,
+      "before": "脉",
+      "after": "脈",
+      "result_unit": "f05-left-body-08",
+      "result_json_path": "pages[4].surfaces[1].units[7].text",
+      "result_start": 14,
+      "result_end": 15,
+      "candidate": "脈",
+      "decision": "採改",
+      "reason": "「緩」上字左部月旁，右側上撇及下方分筆可辨，取「脈」。",
+      "source_image": "https://iiif.lib.keio.ac.jp/FJK/F-i-1/pdf/F-i-1.pdf#page=5",
+      "image_sha256": "8faab1bafe4a88a2e92b08519da3e650018e35e4efa122b0ef915ce7e573a25f",
+      "base_image_sha256": "159e29cc52a3cc91870fd50d6cc2560464ac5828cbeffc58418eab33cffa2ef4",
+      "image_size": [
+        1858,
+        1484
+      ],
+      "bbox": [
+        212,
+        374,
+        279,
+        1345
+      ]
+    }
+  ],
+  "retained": []
+}
